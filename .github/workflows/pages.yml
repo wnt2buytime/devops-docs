@@ -10,10 +10,10 @@ on:
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
-# Учебный инцидент: пока отсутствует право id-token: write.
 permissions:
   contents: read
   pages: write
+  id-token: write
 
 concurrency:
   group: pages
